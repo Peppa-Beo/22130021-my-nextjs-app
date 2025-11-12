@@ -6,7 +6,7 @@ function About() {
             <img src="/beo.jpg" alt="Ảnh đại diện" className="profile-image" />
             <h2>Hi! It`s me :3</h2>
             <p className="bio">
-                I`m just a beginner in making a profolio using React. Please forgive me and feel free to have a look. Thank you!!!
+                I`m just a beginner in making a profolio using Nextjs. Please forgive me and feel free to have a look. Thank you!!!
             </p>
 
             <div className="content">
